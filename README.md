@@ -13,7 +13,12 @@
 
 <br />
 
-<img src="./preview.png" alt="CheckNote Application Preview" width="100%" style="border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,0.12);" />
+| | |
+|:---:|:---:|
+| ![Hero — Landing Page](./docs/screenshots/hero-home.jpg) | ![Powerful Features Section](./docs/screenshots/features.jpg) |
+| *Hero — Landing Page* | *Powerful Features Section* |
+| ![Create New Note — Rich Text Editor](./docs/screenshots/note-editor.png) | ![CTA & Footer Section](./docs/screenshots/cta-section.jpg) |
+| *Create New Note — Rich Text Editor* | *CTA & Footer Section* |
 
 </div>
 
